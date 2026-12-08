@@ -1,25 +1,13 @@
-# DOMAIN,mypikpak.com
 DOMAIN-SUFFIX,mypikpak.com
 DOMAIN-SUFFIX,mypikpak.net
 DOMAIN,api-drive.mypikpak.com
 DOMAIN,user.mypikpak.com
-# DOMAIN,info.mypikpak.com
-# DOMAIN,download.mypikpak.com
-# DOMAIN,res-etl-ssl.mypikpak.com
-# DOMAIN,access.mypikpak.com
 DOMAIN,access.pikpakdrive.com
-# DOMAIN,access.mypikpak.net
 DOMAIN,access.pikpak.me
-# DOMAIN,static.mypikpak.com
-# DOMAIN,config.mypikpak.com
-# DOMAIN,rcv5-sp.mypikpak.com
-# DOMAIN-SUFFIX,v6.mypikpak.com
-# DOMAIN,hub5pr.mypikpak.com
-# DOMAIN,hub5pn.mypikpak.com
-# DOMAIN,hub5pnc.mypikpak.com
-# DOMAIN,sg-thumbnail-drive.mypikpak.com
-# DOMAIN-SUFFIX,mypikpak.com
 DOMAIN,app.adjust.com
 DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN,download.testip.xyz
 DOMAIN-SUFFIX,shuocc.com
+DOMAIN-SUFFIX,pickpackapp.com
+DOMAIN,dl.pikpak.io
+DOMAIN-KEYWORD,pikpak-app
