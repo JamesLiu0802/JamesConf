@@ -1,7 +1,11 @@
+DOMAIN,www.hk.chinamobile.com
+DOMAIN,omniapi.hk.chinamobile.com
+
 DOMAIN-SUFFIX,jable.tv
-DOMAIN-SUFFIX,missav.com
 DOMAIN-SUFFIX,netflav.com
 DOMAIN-SUFFIX,javdb.com
+
+
 
 DOMAIN,xdaforums.com
 DOMAIN-SUFFIX,xda-developers.com
